@@ -2,7 +2,7 @@
 
 天気連動共有カレンダー
 
-🔗 **[アプリを開く](https://damei1230.github.io/weather-calendar/)**
+🔗 **[[天気連動カレンダーを開く](https://damei1230.github.io/weather-calendar/)**
 
 当日から約1週間先までの天気が表示される共有カレンダーです。
 友人や家族を招待して、グループで予定を共有できます。
